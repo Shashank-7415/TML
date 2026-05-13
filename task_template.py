@@ -52,7 +52,7 @@ print("Logits:", logits)
 The submission must be a .csv file with the following format:
 
 -"id": ID of the subset (from 0 to 359)
--"score": Stealing confidence score for each image (float)
+-"score": Stealing confidence score for each model (float)
 """
 
 # Example Submission:
